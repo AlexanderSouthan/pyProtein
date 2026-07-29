@@ -170,6 +170,19 @@ chain_modifications.at['ethylene diamine', 'pka_ipc2_protein'] = 9.247
 chain_modifications.at['ethylene diamine', 'pka_emboss'] = 10.8
 chain_modifications.at['ethylene diamine', 'pka_other'] = 9.4 # value for N-acetyl ethylenediamine from DOI: 10.1039/d5nj02642c
 
+# give data for carboxylic acid modification with dopamine
+chain_modifications.at['dopamine', 'long_name'] = 'dopamine'
+chain_modifications.at['dopamine', 'C'] = 2
+chain_modifications.at['dopamine', 'H'] = 6 # 8 from ethylene diamine - 2 due to loss during modification
+chain_modifications.at['dopamine', 'N'] = 2
+chain_modifications.at['dopamine', 'O'] = -1 # due to loss during modification
+chain_modifications.at['dopamine', 'S'] = 0
+chain_modifications.at['dopamine', 'charge_indicator'] = -1
+chain_modifications.at['dopamine', 'pka_bjellqvist'] = 10
+chain_modifications.at['dopamine', 'pka_ipc_protein'] = 10
+chain_modifications.at['dopamine', 'pka_ipc2_protein'] = 10
+chain_modifications.at['dopamine', 'pka_emboss'] = 10
+chain_modifications.at['dopamine', 'pka_other'] = 10
 
 chain_modifications['molar_mass_residue'] = (
     chain_modifications[atom_masses.index]*atom_masses).sum(axis=1)
