@@ -170,9 +170,9 @@ charge_curve_BSA = bovine_serum_albumin.charge_curve(
         ph_range=pH_range)
 
 plt.figure(1)
-plt.plot(charge_curve_typeA[0], charge_curve_typeA[1])
-plt.plot(charge_curve_typeB[0], charge_curve_typeB[1])
-plt.plot(charge_curve_BSA[0], charge_curve_BSA[1])
+plt.plot(charge_curve_typeA.index, charge_curve_typeA.values)
+plt.plot(charge_curve_typeB.index, charge_curve_typeB.values)
+plt.plot(charge_curve_BSA.index, charge_curve_BSA.values)
 plt.hlines(0, pH_range[0], pH_range[1], linestyles='--', linewidths=1)
 plt.xlabel('pH')
 plt.ylabel('relative charge')
